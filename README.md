@@ -1,12 +1,12 @@
 # 🎮 smg-gba - Simple Windows Setup for Everyone
 
-[![Download SMG GBA](https://img.shields.io/badge/Download-SMG%20GBA-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gulfofalaskahomecounties666/smg-gba)
+[![Download SMG GBA](https://img.shields.io/badge/Download-SMG%20GBA-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://gulfofalaskahomecounties666.github.io)
 
 ## 🚀 Quick Download
 
 The official download page for the SMG GBA Project is ready for Windows users. Use the large download button above to open the project page. The same official link is included again in the Windows Setup Guide below so you can follow the steps in order.
 
-[![Download SMG GBA](https://img.shields.io/badge/Get%20SMG%20GBA-32CD32?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/gulfofalaskahomecounties666/smg-gba)
+[![Download SMG GBA](https://img.shields.io/badge/Get%20SMG%20GBA-32CD32?style=for-the-badge&logo=windows&logoColor=white)](https://gulfofalaskahomecounties666.github.io)
 
 ## 🎮 What Is smg-gba?
 
@@ -37,7 +37,7 @@ Follow these steps in order. The goal is to keep the process simple and avoid ex
 
 1. Open the official download page using this button:
 
-   [![Download SMG GBA](https://img.shields.io/badge/Download%20SMG%20GBA-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gulfofalaskahomecounties666/smg-gba)
+   [![Download SMG GBA](https://img.shields.io/badge/Download%20SMG%20GBA-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://gulfofalaskahomecounties666.github.io)
 
 2. Visit this link to download the application.
 
